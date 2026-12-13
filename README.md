@@ -1,6 +1,6 @@
 # Health Symptom Checker and Medicine Recommender
 
-**Health System Checker v2** is an AI-assisted healthcare web application developed as a Bachelor of Science in Computer Science final-year project. It combines Natural Language Processing (NLP), rule-based reasoning, and machine learning to analyze user-reported symptoms and provide informational health recommendations.
+**Health System Checker** is an AI-assisted healthcare web application developed as a Bachelor of Science in Computer Science final-year project. It combines Natural Language Processing (NLP), rule-based reasoning, and machine learning to analyze user-reported symptoms and provide informational health recommendations.
 
 ## 1. Project Overview
 
